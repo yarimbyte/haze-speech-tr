@@ -2,7 +2,7 @@
 
 [🇹🇷 Türkçe](docs/README.tr.md)
 
-Turkish voices stumble over "Wi-Fi", "update" or "GB". This rewrites the text just before it is spoken, so the voice you already use says it the way people do.
+Prepares Turkish text for speech, so that English words are pronounced correctly.
 
 > 🚧 **In progress: there is no code here yet.** A first version runs in my own home; I am turning it into something you
 > can install.
