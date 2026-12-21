@@ -2,8 +2,6 @@
 
 [🇹🇷 Türkçe](docs/README.tr.md)
 
-**Makes Turkish text-to-speech pronounce English words, abbreviations and numbers properly.**
-
 Turkish voices stumble over "Wi-Fi", "update" or "GB". This rewrites the text just before it is spoken, so the voice you already use says it the way people do.
 
 > 🚧 **In progress: there is no code here yet.** A first version runs in my own home; I am turning it into something you

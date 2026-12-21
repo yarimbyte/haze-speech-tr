@@ -2,8 +2,6 @@
 
 [🇬🇧 English](../README.md)
 
-**Türkçe seslendirmenin İngilizce kelimeleri, kısaltmaları ve sayıları doğru okumasını sağlar.**
-
 Türkçe sesler "Wi-Fi", "update" ya da "GB" görünce tökezler. Bu paket metni okunmadan hemen önce düzenler, kullandığınız ses de insanların söylediği gibi söyler.
 
 > 🚧 **Yapım aşamasında: burada henüz kod yok.** İlk hâli kendi evimde çalışıyor, sizin de kurabileceğiniz bir şeye
