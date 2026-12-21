@@ -19,6 +19,10 @@ Türkçe metni seslendirmeye hazırlar, İngilizce kelimeler doğru okunur.
 GitHub'a push attım   ->  githab'a puş attım
 ```
 
+Kendi sistemimizde çalışan ilk hâlin gerçek çıktısı:
+
+![İçinde İngilizce kelime geçen beş cümle ve her birinin altında sesin okuyacağı metin](images/examples.png)
+
 ## Nasıl davranacak
 
 - Türkçe metnin içindeki İngilizce kelimeleri, kısaltmaları ve Markdown işaretlerini halleder.

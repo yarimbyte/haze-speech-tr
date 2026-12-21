@@ -19,6 +19,10 @@ Prepares Turkish text for speech, so that English words are pronounced correctly
 GitHub'a push attım   ->  githab'a puş attım
 ```
 
+Real output of the version that runs in our own setup:
+
+![Five Turkish sentences with English words, each followed by the text the voice reads](docs/images/examples.png)
+
 ## How it will behave
 
 - Handles English words, abbreviations and Markdown inside Turkish text.
